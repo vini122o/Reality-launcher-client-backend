@@ -73,6 +73,19 @@ function requireAdmin(req, res, next) {
 
 // ---------- Público ----------
 
+app.get('/', (_req, res) => {
+  res.type('html').send(
+    '<!doctype html><html><body style="font-family:sans-serif;background:#0b0f14;color:#e8eef7;padding:2rem">' +
+    '<h1>Reality Client Backend</h1>' +
+    '<p>Online.</p>' +
+    '<ul>' +
+    '<li><a style="color:#7dd3fc" href="/health">/health</a></li>' +
+    '<li><a style="color:#7dd3fc" href="/api/manifest">/api/manifest</a></li>' +
+    '<li><a style="color:#7dd3fc" href="/api/update">/api/update</a></li>' +
+    '</ul></body></html>'
+  );
+});
+
 app.get('/health', (_req, res) => {
   res.json({ ok: true, service: 'reality-client-backend' });
 });
