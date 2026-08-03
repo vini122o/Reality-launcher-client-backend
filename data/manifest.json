@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2026-08-03T00:00:00.000Z",
+  "launcher": {
+    "latestVersion": "1.0.0",
+    "downloadUrl": "",
+    "notes": "Versão inicial do Reality Client"
+  },
+  "discord": {
+    "reality": "https://discord.gg/JJHScuCf8y",
+    "kowa": "https://discord.gg/6jRn5jKCnd"
+  },
+  "features": {
+    "autoCapeMod": true,
+    "hideCoreMods": true,
+    "offlineSkins": true
+  },
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "message": "",
+    "url": ""
+  },
+  "creators": [],
+  "codes": {}
+}
