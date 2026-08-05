@@ -64,6 +64,14 @@ function writeManifest(data) {
 }
 
 function requireAdmin(req, res, next) {
+  if (ADMIN_TOKEN === 'troque-este-token') {
+    // Token padrão nunca deve ser aceito: ele está escrito no próprio código-fonte,
+    // então qualquer pessoa com acesso ao repo consegue usar as rotas admin.
+    return res.status(503).json({
+      error: 'admin_disabled_default_token',
+      message: 'Defina a variável de ambiente ADMIN_TOKEN no servidor para liberar as rotas /api/admin/*.'
+    });
+  }
   const token = req.headers['x-admin-token'] || req.query.token;
   if (!token || token !== ADMIN_TOKEN) {
     return res.status(401).json({ error: 'unauthorized' });
