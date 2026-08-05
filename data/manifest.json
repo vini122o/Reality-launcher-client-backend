@@ -2,9 +2,9 @@
   "version": 1,
   "updatedAt": "2026-08-03T00:00:00.000Z",
   "launcher": {
-    "latestVersion": "1.0.2",
+    "latestVersion": "1.0.4",
     "downloadUrl": "https://github.com/oioi84440-ctrl/reality-release/releases/download/1.0.4/Reality.Client.Launcher.Setup.1.0.4.exe",
-    "notes": "Update!"
+    "notes": "Nova Versão do Launcher!"
   },
   "discord": {
     "reality": "https://discord.gg/JJHScuCf8y",
